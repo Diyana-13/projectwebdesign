@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Master Class on Agentic AI</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#050816;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    nav{
+      width:100%;
+      padding:18px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      z-index:999;
+      background:rgba(0,0,0,0.5);
+      backdrop-filter:blur(12px);
+    }
+
+    nav h2{
+      color:#00e5ff;
+      font-size:28px;
+    }
+
+    nav ul{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+    }
+
+    nav ul li a:hover{
+      color:#00e5ff;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:120px 8% 50px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      background:linear-gradient(90deg,#00e5ff,#8a2be2,#00ff95);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      white-space:nowrap;
+    }
+
+    .hero p{
+      color:#d1d1d1;
+      margin:20px 0;
+    }
+
+    .btn{
+      padding:15px 30px;
+      border-radius:40px;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    .primary-btn{
+      background:linear-gradient(90deg,#00e5ff,#8a2be2);
+      color:white;
+    }
+
+    section{
+      padding:90px 8%;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#00e5ff;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.07);
+      padding:25px;
+      border-radius:20px;
+      text-align:center;
+    }
+
+    .card i{
+      font-size:40px;
+      color:#00e5ff;
+    }
+
+    .event-info{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .event-box{
+      background:#101935;
+      padding:25px;
+      border-radius:20px;
+      text-align:center;
+    }
+
+    .event-box i{
+      font-size:40px;
+      color:#00e5ff;
+    }
+
+    .instructor{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      align-items:center;
+      gap:40px;
+    }
+
+    .instructor img{
+      width:300px;
+      border-radius:20px;
+      border:3px solid #00e5ff;
+    }
+
+    .instructor-text{
+      max-width:500px;
+    }
+
+    .contact-box{
+      text-align:center;
+      background:#101935;
+      padding:30px;
+      border-radius:20px;
+    }
+
+    footer{
+      background:#0a0f20;
+      text-align:center;
+      padding:30px;
+      margin-top:20px;
+    }
+
+    .floating-social{
+      position:fixed;
+      bottom:30px;
+      right:20px;
+      display:flex;
+      flex-direction:column;
+      gap:15px;
+    }
+
+    .floating-social a{
+      width:55px;
+      height:55px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      font-size:22px;
+    }
+
+    .whatsapp{background:#25D366;}
+    .instagram{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);}
+    .linkedin{background:#0077b5;}
+
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Agentic AI</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#event">Event</a></li>
+    <li><a href="#participants">Participants</a></li>
+    <li><a href="#instructor">Instructor</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div>
+    <h1>Master Class on Agentic AI</h1>
+    <p>Explore AI Automation, Intelligent Agents, and Future Tech</p>
+    <a href="#" class="btn primary-btn">Register Now</a>
+  </div>
+</section>
+
+<section id="event">
+  <h2 class="section-title">Event Details</h2>
+
+  <div class="event-info">
+    <div class="event-box">
+      <i class="fa-solid fa-calendar-days"></i>
+      <h3>14 May 2026</h3>
+    </div>
+
+    <div class="event-box">
+      <i class="fa-solid fa-clock"></i>
+      <h3>10:00 AM - 12:00 PM</h3>
+    </div>
+
+    <div class="event-box">
+      <i class="fa-solid fa-hourglass-half"></i>
+      <h3>2 Hours Session</h3>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About The Event</h2>
+
+  <div class="cards">
+    <div class="card"><i class="fa-solid fa-robot"></i><h3>AI Innovation</h3></div>
+    <div class="card"><i class="fa-solid fa-users"></i><h3>Open To All</h3></div>
+    <div class="card"><i class="fa-solid fa-laptop"></i><h3>Online & Offline</h3></div>
+  </div>
+</section>
+
+<section id="instructor">
+  <h2 class="section-title">Instructor</h2>
+
+  <div class="instructor">
+    <img src="./Screenshot 2026-05-09 133701.png" alt="Instructor">
+
+    <div class="instructor-text">
+      <h3>Dr. Suresh Kannaiyan</h3>
+      <p>Founder & CEO of Menmozhi Technologies Pvt Ltd</p>
+      <p>Expert in AI, Machine Learning & Agentic Systems</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+
+  <div class="contact-box">
+    <p>Email: contact@gmail.com</p>
+    <p>Phone: +91 8220033325</p>
+  </div>
+</section>
+
+<!-- 👇 ADDED CREDIT MESSAGE -->
+<section style="text-align:center; padding:40px 8%; color:#aaa; font-size:14px;">
+  <p>
+    "This webpage was developed by <b>Diyana Angel</b>, <b>Sharon Vincy</b> and <b>Lincy Evangeline</b>, AI Engineering Interns."
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Agentic AI Workshop</p>
+</footer>
+
+<div class="floating-social">
+  <a href="#" class="whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="#" class="instagram"><i class="fa-brands fa-instagram"></i></a>
+  <a href="#" class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+</div>
+
+</body>
+</html>
